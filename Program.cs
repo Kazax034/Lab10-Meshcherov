@@ -24,3 +24,15 @@ double average = (double)sum / grades.Length;
 Console.WriteLine($"Сумма оценок: {sum}");
 Console.WriteLine($"Средний балл: {average}");
 
+
+int[] points = { 10, 20, 15 };
+
+for (int i = 0; i < points.Length; i++)
+{
+    points[i] = points[i] + 5;
+}
+
+foreach (int point in points)
+{
+    Console.WriteLine(point);
+}
