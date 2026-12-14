@@ -21,21 +21,6 @@ foreach (int point in points)
     Console.WriteLine(point);
 }
 
-
-
-int[] numbers = { 5, 10, 15, 20, 25 };
-
-int sum = 0;
-
-foreach (int number in numbers)
-{
-    Console.WriteLine(number);
-    sum += number;
-}
-
-Console.WriteLine($"Сумма чисел: {sum}");
-
-
 string[] days =
 {
     "Понедельник",
@@ -50,4 +35,38 @@ string[] days =
 foreach (string day in days)
 {
     Console.WriteLine(day + "!");
+}
+
+
+int[] prices = { 250, 600, 750, 300, 1200, 450 };
+
+int sum = 0;
+int count = 0;
+
+foreach (int price in prices)
+{
+    sum += price;
+
+    if (price > 500)
+    {
+        count++;
+    }
+}
+
+Console.WriteLine($"Общая сумма цен: {sum} рублей");
+Console.WriteLine($"Товаров дороже 500 рублей: {count}");
+
+
+int[] numbers = { 5, 10, 15, 20, 25 };
+
+// Исправленный вариант через for
+for (int i = 0; i < numbers.Length; i++)
+{
+    numbers[i] = numbers[i] + 1;
+}
+
+// Вывод результата
+foreach (int number in numbers)
+{
+    Console.WriteLine(number);
 }
